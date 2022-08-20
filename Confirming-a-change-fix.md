@@ -1,4 +1,4 @@
-The GitHub actions builds do not detect runtime issues with a new game/launcher versions. In this case you many have to manually confirm a change. I use the following commands in command blocks to confirm the change:
+The GitHub actions builds do not detect runtime issues with new game/launcher versions. In this case you many have to manually confirm a change. I use the following commands in command blocks to confirm the change:
 
 1. Summon a villager (triple click to select all or use the copy button, it's a long line):
 ```
