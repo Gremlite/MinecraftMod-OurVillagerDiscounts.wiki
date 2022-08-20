@@ -1,0 +1,1 @@
+This wiki is purely for development of the mod, if you're a player looking for help -- please create an issue or comment on CurseForge!
