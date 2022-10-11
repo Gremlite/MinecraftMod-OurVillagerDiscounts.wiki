@@ -1,7 +1,7 @@
-The GitHub actions builds do not detect runtime issues with new game/launcher versions. In this case you many have to manually confirm a change. It would be ideal if we could use integration tests like those [described by Henrik Kniberg](https://www.youtube.com/watch?v=TNkPE6NTNHQ) for mods. If you have a strategy for doing this that doesn't rely on solutions that upgrade out of band with the official Minecraft release, please reach out to me!
+| It would be ideal if we could use integration tests like those [described by Henrik Kniberg](https://www.youtube.com/watch?v=TNkPE6NTNHQ) for mods. If you have a strategy for doing this that doesn't rely on solutions that upgrade out of band with the official Minecraft release, please reach out to me! |
+| - |
 
-
-I use the following commands in command blocks to confirm the change:
+The GitHub actions builds do not detect runtime issues with new game/launcher versions. In this case you many have to manually confirm a change. I use the following commands in command blocks to confirm the change:
 
 1. Summon a villager (triple click to select all or use the copy button, it's a long line):
 ```
